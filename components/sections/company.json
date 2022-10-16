@@ -1,0 +1,32 @@
+{
+  "collectionName": "components_sections_companies",
+  "info": {
+    "name": "company",
+    "icon": "fax",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "name": {
+      "type": "string"
+    },
+    "address": {
+      "type": "string"
+    },
+    "phone": {
+      "type": "string"
+    },
+    "lng": {
+      "type": "string"
+    },
+    "lat": {
+      "type": "string"
+    },
+    "sort": {
+      "type": "integer"
+    },
+    "province": {
+      "type": "string"
+    }
+  }
+}

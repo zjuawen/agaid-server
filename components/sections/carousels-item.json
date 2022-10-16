@@ -1,0 +1,37 @@
+{
+  "collectionName": "components_sections_carousels_items",
+  "info": {
+    "name": "carousels-item",
+    "icon": "list",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "media": {
+      "model": "file",
+      "via": "related",
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos"
+      ],
+      "plugin": "upload",
+      "required": false,
+      "pluginOptions": {}
+    },
+    "title": {
+      "type": "string"
+    },
+    "url": {
+      "type": "string"
+    },
+    "article": {
+      "model": "article"
+    },
+    "sort": {
+      "type": "integer",
+      "default": 0,
+      "required": false
+    }
+  }
+}

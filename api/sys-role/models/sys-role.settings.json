@@ -1,0 +1,33 @@
+{
+  "kind": "collectionType",
+  "collectionName": "sys_roles",
+  "info": {
+    "name": "SysRole",
+    "description": ""
+  },
+  "options": {
+    "increments": true,
+    "timestamps": true,
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "roleName": {
+      "type": "string"
+    },
+    "remark": {
+      "type": "string"
+    },
+    "alias": {
+      "type": "string"
+    },
+    "editable": {
+      "type": "integer",
+      "default": 1,
+      "required": true
+    },
+    "menus": {
+      "collection": "sys-menu"
+    }
+  }
+}

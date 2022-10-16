@@ -1,0 +1,39 @@
+{
+  "kind": "collectionType",
+  "collectionName": "dicts",
+  "info": {
+    "name": "dict",
+    "description": ""
+  },
+  "options": {
+    "increments": true,
+    "timestamps": true,
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "name": {
+      "type": "string"
+    },
+    "type": {
+      "type": "string"
+    },
+    "code": {
+      "type": "string"
+    },
+    "value": {
+      "type": "string"
+    },
+    "order_num": {
+      "type": "string"
+    },
+    "remark": {
+      "type": "string"
+    },
+    "del_flag": {
+      "type": "boolean",
+      "default": false,
+      "required": true
+    }
+  }
+}

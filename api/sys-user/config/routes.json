@@ -1,0 +1,12 @@
+{
+  "routes": [
+    {
+      "method": "POST",
+      "path": "/sys-user/create",
+      "handler": "sys-user.register",
+      "config": {
+        "policies": []
+      }
+    }
+  ]
+}

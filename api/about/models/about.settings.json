@@ -1,0 +1,27 @@
+{
+  "kind": "singleType",
+  "collectionName": "abouts",
+  "info": {
+    "name": "about",
+    "description": ""
+  },
+  "options": {
+    "increments": true,
+    "timestamps": true,
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "company": {
+      "type": "richtext"
+    },
+    "organization": {
+      "type": "richtext"
+    },
+    "qualification": {
+      "type": "component",
+      "repeatable": true,
+      "component": "sections.qualification"
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "kind": "collectionType",
+  "collectionName": "categories",
+  "info": {
+    "name": "category",
+    "description": ""
+  },
+  "options": {
+    "increments": true,
+    "timestamps": true,
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "name": {
+      "type": "string",
+      "required": true,
+      "pluginOptions": {}
+    },
+    "parent": {
+      "model": "category"
+    },
+    "type": {
+      "type": "integer",
+      "required": true,
+      "default": 1,
+      "private": true
+    },
+    "slug": {
+      "type": "string"
+    },
+    "sort": {
+      "type": "integer",
+      "default": 1
+    }
+  }
+}

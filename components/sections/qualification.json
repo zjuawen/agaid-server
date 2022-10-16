@@ -1,0 +1,30 @@
+{
+  "collectionName": "components_sections_qualifications",
+  "info": {
+    "name": "qualification",
+    "icon": "layer-group",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "thumb": {
+      "model": "file",
+      "via": "related",
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos"
+      ],
+      "plugin": "upload",
+      "required": false,
+      "pluginOptions": {}
+    },
+    "name": {
+      "type": "string"
+    },
+    "sort": {
+      "type": "integer",
+      "default": 1
+    }
+  }
+}

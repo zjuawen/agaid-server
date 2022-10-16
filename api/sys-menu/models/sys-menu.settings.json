@@ -1,0 +1,42 @@
+{
+  "kind": "collectionType",
+  "collectionName": "sys_menus",
+  "info": {
+    "name": "SysMenu",
+    "description": ""
+  },
+  "options": {
+    "increments": true,
+    "timestamps": true,
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "name": {
+      "type": "string"
+    },
+    "url": {
+      "type": "string"
+    },
+    "perms": {
+      "type": "string"
+    },
+    "type": {
+      "type": "integer"
+    },
+    "icon": {
+      "type": "string"
+    },
+    "orderNum": {
+      "type": "integer"
+    },
+    "editable": {
+      "type": "integer",
+      "required": true,
+      "default": 1
+    },
+    "parent": {
+      "model": "sys-menu"
+    }
+  }
+}
