@@ -8,7 +8,7 @@
   "options": {
     "increments": true,
     "timestamps": true,
-    "draftAndPublish": true
+    "draftAndPublish": false
   },
   "pluginOptions": {},
   "attributes": {
@@ -22,23 +22,11 @@
       "required": true,
       "pluginOptions": {}
     },
-    "content": {
-      "type": "richtext",
-      "required": true,
-      "pluginOptions": {}
-    },
-    "slug": {
-      "type": "uid",
-      "targetField": "title",
-      "required": true
-    },
-    "image": {
-      "model": "file",
+    "images": {
+      "collection": "file",
       "via": "related",
       "allowedTypes": [
-        "files",
-        "images",
-        "videos"
+        "images"
       ],
       "plugin": "upload",
       "required": false,
@@ -47,38 +35,22 @@
     "type": {
       "pluginOptions": {},
       "type": "integer",
-      "required": true
+      "required": true,
+      "default": 1
     },
     "author": {
       "plugin": "users-permissions",
       "model": "user"
     },
-    "categories": {
-      "collection": "category"
-    },
-    "views": {
+    "view_count": {
       "type": "integer",
       "default": 0,
       "required": true
     },
-    "is_home": {
-      "type": "boolean",
-      "default": false,
-      "required": true
-    },
-    "abbr": {
-      "type": "string"
-    },
-    "sort": {
-      "default": 100,
-      "type": "integer"
-    },
-    "video": {
-      "model": "file",
+    "videos": {
+      "collection": "file",
       "via": "related",
       "allowedTypes": [
-        "images",
-        "files",
         "videos"
       ],
       "plugin": "upload",
@@ -89,6 +61,24 @@
       "type": "integer",
       "default": 0,
       "required": true
+    },
+    "professor": {
+      "model": "professor"
+    },
+    "up_count": {
+      "type": "integer",
+      "default": 0
+    },
+    "is_delete": {
+      "type": "boolean",
+      "default": false
+    },
+    "auth_content": {
+      "type": "text"
+    },
+    "collect_count": {
+      "type": "integer",
+      "default": 0
     }
   }
 }

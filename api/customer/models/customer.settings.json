@@ -2,12 +2,13 @@
   "kind": "collectionType",
   "collectionName": "customers",
   "info": {
-    "name": "customer"
+    "name": "customer",
+    "description": ""
   },
   "options": {
     "increments": true,
     "timestamps": true,
-    "draftAndPublish": true
+    "draftAndPublish": false
   },
   "pluginOptions": {},
   "attributes": {
@@ -25,6 +26,10 @@
     },
     "phone_number": {
       "type": "string"
+    },
+    "user": {
+      "plugin": "users-permissions",
+      "model": "user"
     }
   }
 }

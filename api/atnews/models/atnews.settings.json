@@ -1,0 +1,65 @@
+{
+  "kind": "collectionType",
+  "collectionName": "atnews",
+  "info": {
+    "name": "atnews",
+    "description": ""
+  },
+  "options": {
+    "increments": true,
+    "timestamps": true,
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    },
+    "content": {
+      "type": "richtext"
+    },
+    "image": {
+      "model": "file",
+      "via": "related",
+      "allowedTypes": [
+        "images"
+      ],
+      "plugin": "upload",
+      "required": false,
+      "pluginOptions": {}
+    },
+    "video": {
+      "model": "file",
+      "via": "related",
+      "allowedTypes": [
+        "videos"
+      ],
+      "plugin": "upload",
+      "required": false,
+      "pluginOptions": {}
+    },
+    "type": {
+      "type": "integer",
+      "default": 1
+    },
+    "view_count": {
+      "type": "integer",
+      "default": 0
+    },
+    "up_count": {
+      "type": "integer",
+      "default": 0
+    },
+    "is_top": {
+      "type": "boolean",
+      "default": false
+    },
+    "author": {
+      "plugin": "users-permissions",
+      "model": "user"
+    }
+  }
+}

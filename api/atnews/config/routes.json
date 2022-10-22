@@ -1,0 +1,84 @@
+{
+  "routes": [
+    {
+      "method": "GET",
+      "path": "/atnews",
+      "handler": "atnews.find",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/atnews/count",
+      "handler": "atnews.count",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/atnews/:id",
+      "handler": "atnews.findOne",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/atnews",
+      "handler": "atnews.create",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "PUT",
+      "path": "/atnews/:id",
+      "handler": "atnews.update",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "DELETE",
+      "path": "/atnews/:id",
+      "handler": "atnews.delete",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/atnews/publish/:id",
+      "handler": "atnews.publish",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/atnews/unpublish/:id",
+      "handler": "atnews.unpublish",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/atnews/browse/:id",
+      "handler": "atnews.browse",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/atnews/doup/:id",
+      "handler": "atnews.doup",
+      "config": {
+        "policies": []
+      }
+    }
+  ]
+}

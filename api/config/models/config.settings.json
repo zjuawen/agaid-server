@@ -35,11 +35,6 @@
     },
     "site_copyright": {
       "type": "string"
-    },
-    "links": {
-      "type": "component",
-      "repeatable": true,
-      "component": "sections.links"
     }
   }
 }

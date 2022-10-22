@@ -13,8 +13,8 @@ module.exports = {
    * @return {Object}
    */
   async findOne(ctx) {
-    const { slug } = ctx.params;
-    const entity = await strapi.services.article.findOne({ slug, _publicationState: 'preview' });
+    const { id } = ctx.params;
+    const entity = await strapi.services.article.findOne({ id, _publicationState: 'preview' });
     return sanitizeEntity(entity, { model: strapi.models.article });
   },
   /**
@@ -32,7 +32,7 @@ module.exports = {
     }
 
     const params = { id: entity.id };
-    const data = { views: ((+entity.views||0) + 1) };
+    const data = { views: ((+entity.view_count||0) + 1) };
 
     return strapi.entityService.update({ params, data }, { model });
   },
@@ -41,41 +41,17 @@ module.exports = {
    *
    * @return {Object}
    */
-  async publish(ctx) {
+  async doup(ctx) {
     const { id } = ctx.params;
     const model = 'application::article.article'
 
     const entity = await strapi.services.article.findOne({ id, _publicationState: 'preview' });
-
-    if (entity[PUBLISHED_AT_ATTRIBUTE]) {
-      throw strapi.errors.badRequest('already.published');
-    }
-
-    // validate the entity is valid for publication
-    await strapi.entityValidator.validateEntityCreation(strapi.getModel(model), entity);
-
-    const params = { id: entity.id };
-    const data = { [PUBLISHED_AT_ATTRIBUTE]: new Date() };
-
-    return strapi.entityService.update({ params, data }, { model });
-  },
-  /**
-   * Retrieve a record.
-   *
-   * @return {Object}
-   */
-  async unpublish(ctx) {
-    const { id } = ctx.params;
-    const model = 'application::article.article'
-
-    const entity = await strapi.services.article.findOne({ id, _publicationState: 'preview' });
-
-    if (!entity[PUBLISHED_AT_ATTRIBUTE]) {
-      throw strapi.errors.badRequest('already.draft');
+    if (!entity['id']) {
+      throw strapi.errors.badRequest('fail');
     }
 
     const params = { id: entity.id };
-    const data = { [PUBLISHED_AT_ATTRIBUTE]: null };
+    const data = { views: ((+entity.up_count||0) + 1) };
 
     return strapi.entityService.update({ params, data }, { model });
   }

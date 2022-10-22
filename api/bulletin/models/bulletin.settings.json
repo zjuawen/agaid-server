@@ -1,0 +1,54 @@
+{
+  "kind": "collectionType",
+  "collectionName": "bulletins",
+  "info": {
+    "name": "bulletin",
+    "description": ""
+  },
+  "options": {
+    "increments": true,
+    "timestamps": true,
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "content": {
+      "type": "richtext"
+    },
+    "image": {
+      "collection": "file",
+      "via": "related",
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos"
+      ],
+      "plugin": "upload",
+      "required": false,
+      "pluginOptions": {}
+    },
+    "type": {
+      "type": "integer",
+      "default": 1
+    },
+    "author": {
+      "plugin": "users-permissions",
+      "model": "user"
+    },
+    "views": {
+      "type": "integer",
+      "default": 0
+    },
+    "sort": {
+      "type": "integer",
+      "default": 100
+    },
+    "state": {
+      "type": "integer",
+      "default": 1
+    }
+  }
+}

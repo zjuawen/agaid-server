@@ -73,7 +73,7 @@ module.exports = {
 
 		const role = await strapi
 		  .query('role', 'users-permissions')
-		  .findOne({ type: 'admin' }, []);
+		  .findOne({ type: 'webadmin' }, []);
 
 		if (!role) {
 		  return ctx.badRequest(

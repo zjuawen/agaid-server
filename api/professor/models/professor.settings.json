@@ -2,20 +2,54 @@
   "kind": "collectionType",
   "collectionName": "professors",
   "info": {
-    "name": "professor"
+    "name": "professor",
+    "description": ""
   },
   "options": {
     "increments": true,
     "timestamps": true,
-    "draftAndPublish": true
+    "draftAndPublish": false
   },
   "pluginOptions": {},
   "attributes": {
     "name": {
       "type": "string"
     },
-    "conetnt": {
+    "description": {
+      "type": "string"
+    },
+    "content": {
       "type": "richtext"
+    },
+    "image": {
+      "model": "file",
+      "via": "related",
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos"
+      ],
+      "plugin": "upload",
+      "required": false,
+      "pluginOptions": {}
+    },
+    "author": {
+      "plugin": "users-permissions",
+      "model": "user"
+    },
+    "sort": {
+      "type": "integer",
+      "default": 100
+    },
+    "state": {
+      "type": "integer",
+      "default": 1
+    },
+    "area": {
+      "type": "text"
+    },
+    "phone": {
+      "type": "string"
     }
   }
 }

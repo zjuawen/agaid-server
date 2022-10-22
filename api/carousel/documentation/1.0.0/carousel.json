@@ -530,39 +530,6 @@
           "desc": {
             "type": "string"
           },
-          "category": {
-            "required": [
-              "id",
-              "name",
-              "type"
-            ],
-            "properties": {
-              "id": {
-                "type": "string"
-              },
-              "name": {
-                "type": "string"
-              },
-              "parent": {
-                "type": "string"
-              },
-              "type": {
-                "type": "integer"
-              },
-              "slug": {
-                "type": "string"
-              },
-              "sort": {
-                "type": "integer"
-              },
-              "created_by": {
-                "type": "string"
-              },
-              "updated_by": {
-                "type": "string"
-              }
-            }
-          },
           "medias": {
             "type": "array",
             "items": {
@@ -656,11 +623,8 @@
                         "id",
                         "title",
                         "description",
-                        "content",
-                        "slug",
                         "type",
-                        "views",
-                        "is_home",
+                        "view_count",
                         "state"
                       ],
                       "properties": {
@@ -673,14 +637,11 @@
                         "description": {
                           "type": "string"
                         },
-                        "content": {
-                          "type": "string"
-                        },
-                        "slug": {
-                          "type": "uid"
-                        },
-                        "image": {
-                          "type": "string"
+                        "images": {
+                          "type": "array",
+                          "items": {
+                            "type": "string"
+                          }
                         },
                         "type": {
                           "type": "integer"
@@ -688,32 +649,32 @@
                         "author": {
                           "type": "string"
                         },
-                        "categories": {
+                        "view_count": {
+                          "type": "integer"
+                        },
+                        "videos": {
                           "type": "array",
                           "items": {
                             "type": "string"
                           }
                         },
-                        "views": {
-                          "type": "integer"
-                        },
-                        "is_home": {
-                          "type": "boolean"
-                        },
-                        "abbr": {
-                          "type": "string"
-                        },
-                        "sort": {
-                          "type": "integer"
-                        },
-                        "video": {
-                          "type": "string"
-                        },
                         "state": {
                           "type": "integer"
                         },
-                        "published_at": {
+                        "professor": {
                           "type": "string"
+                        },
+                        "up_count": {
+                          "type": "integer"
+                        },
+                        "is_delete": {
+                          "type": "boolean"
+                        },
+                        "auth_content": {
+                          "type": "string"
+                        },
+                        "collect_count": {
+                          "type": "integer"
                         },
                         "created_by": {
                           "type": "string"
@@ -749,9 +710,6 @@
           "desc": {
             "type": "string"
           },
-          "category": {
-            "type": "string"
-          },
           "medias": {
             "type": "array",
             "items": {
@@ -845,11 +803,8 @@
                         "id",
                         "title",
                         "description",
-                        "content",
-                        "slug",
                         "type",
-                        "views",
-                        "is_home",
+                        "view_count",
                         "state"
                       ],
                       "properties": {
@@ -862,14 +817,11 @@
                         "description": {
                           "type": "string"
                         },
-                        "content": {
-                          "type": "string"
-                        },
-                        "slug": {
-                          "type": "uid"
-                        },
-                        "image": {
-                          "type": "string"
+                        "images": {
+                          "type": "array",
+                          "items": {
+                            "type": "string"
+                          }
                         },
                         "type": {
                           "type": "integer"
@@ -877,32 +829,32 @@
                         "author": {
                           "type": "string"
                         },
-                        "categories": {
+                        "view_count": {
+                          "type": "integer"
+                        },
+                        "videos": {
                           "type": "array",
                           "items": {
                             "type": "string"
                           }
                         },
-                        "views": {
-                          "type": "integer"
-                        },
-                        "is_home": {
-                          "type": "boolean"
-                        },
-                        "abbr": {
-                          "type": "string"
-                        },
-                        "sort": {
-                          "type": "integer"
-                        },
-                        "video": {
-                          "type": "string"
-                        },
                         "state": {
                           "type": "integer"
                         },
-                        "published_at": {
+                        "professor": {
                           "type": "string"
+                        },
+                        "up_count": {
+                          "type": "integer"
+                        },
+                        "is_delete": {
+                          "type": "boolean"
+                        },
+                        "auth_content": {
+                          "type": "string"
+                        },
+                        "collect_count": {
+                          "type": "integer"
                         },
                         "created_by": {
                           "type": "string"

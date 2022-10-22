@@ -1,0 +1,76 @@
+{
+  "routes": [
+    {
+      "method": "GET",
+      "path": "/bulletins",
+      "handler": "bulletin.find",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/bulletins/count",
+      "handler": "bulletin.count",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/bulletins/:id",
+      "handler": "bulletin.findOne",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/bulletins",
+      "handler": "bulletin.create",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "PUT",
+      "path": "/bulletins/:id",
+      "handler": "bulletin.update",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "DELETE",
+      "path": "/bulletins/:id",
+      "handler": "bulletin.delete",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/bulletins/publish/:id",
+      "handler": "bulletin.publish",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/bulletins/unpublish/:id",
+      "handler": "bulletin.unpublish",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/bulletins/browse/:id",
+      "handler": "bulletin.browse",
+      "config": {
+        "policies": []
+      }
+    }
+  ]
+}

@@ -15,7 +15,7 @@ module.exports = {
 	async findMe(ctx) {
 		let user = ctx.state.user;
 		if (user && user.supper) {
-			let result = await strapi.services['sys-menu'].find({type_in: [0, 1], _sort: 'orderNum:ASC'});
+			let result = await strapi.services['sys-menu'].find({type_in: [0, 1, 2], _sort: 'orderNum:ASC'});
 			return result;
 		} else {
 			let result = await strapi.services['sys-role'].findOne({id: user.menuRole});

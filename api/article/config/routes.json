@@ -18,7 +18,7 @@
     },
     {
       "method": "GET",
-      "path": "/articles/:slug",
+      "path": "/articles/:id",
       "handler": "article.findOne",
       "config": {
         "policies": []
@@ -50,24 +50,16 @@
     },
     {
       "method": "POST",
-      "path": "/articles/publish/:id",
-      "handler": "article.publish",
-      "config": {
-        "policies": []
-      }
-    },
-    {
-      "method": "POST",
-      "path": "/articles/unpublish/:id",
-      "handler": "article.unpublish",
-      "config": {
-        "policies": []
-      }
-    },
-    {
-      "method": "POST",
       "path": "/articles/browse/:id",
       "handler": "article.browse",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/articles/doup/:id",
+      "handler": "article.doup",
       "config": {
         "policies": []
       }

@@ -1,0 +1,46 @@
+{
+  "kind": "collectionType",
+  "collectionName": "consults",
+  "info": {
+    "name": "consult",
+    "description": ""
+  },
+  "options": {
+    "increments": true,
+    "timestamps": true,
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "content": {
+      "type": "text"
+    },
+    "parent": {
+      "type": "integer",
+      "default": 0
+    },
+    "status": {
+      "type": "integer",
+      "default": 0
+    },
+    "article": {
+      "model": "article"
+    },
+    "customer": {
+      "model": "customer"
+    },
+    "reply_user": {
+      "plugin": "users-permissions",
+      "model": "user"
+    },
+    "reply_content": {
+      "type": "text"
+    },
+    "reply_time": {
+      "type": "datetime"
+    },
+    "auth_content": {
+      "type": "text"
+    }
+  }
+}
