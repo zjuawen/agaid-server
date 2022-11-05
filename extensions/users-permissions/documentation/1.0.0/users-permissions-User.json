@@ -1291,6 +1291,98 @@
                 "type": "string"
               }
             }
+          },
+          "customer": {
+            "required": [
+              "id"
+            ],
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "openid": {
+                "type": "string"
+              },
+              "nickname": {
+                "type": "string"
+              },
+              "avatar": {
+                "type": "string"
+              },
+              "name": {
+                "type": "string"
+              },
+              "phone_number": {
+                "type": "string"
+              },
+              "gender": {
+                "type": "integer"
+              },
+              "province": {
+                "type": "string"
+              },
+              "city": {
+                "type": "string"
+              },
+              "country": {
+                "type": "string"
+              },
+              "language": {
+                "type": "string"
+              },
+              "created_by": {
+                "type": "string"
+              },
+              "updated_by": {
+                "type": "string"
+              }
+            }
+          },
+          "professor": {
+            "required": [
+              "id"
+            ],
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "name": {
+                "type": "string"
+              },
+              "description": {
+                "type": "string"
+              },
+              "content": {
+                "type": "string"
+              },
+              "image": {
+                "type": "string"
+              },
+              "author": {
+                "type": "string"
+              },
+              "sort": {
+                "type": "integer"
+              },
+              "state": {
+                "type": "integer"
+              },
+              "area": {
+                "type": "string"
+              },
+              "phone": {
+                "type": "string"
+              },
+              "collect_count": {
+                "type": "integer"
+              },
+              "created_by": {
+                "type": "string"
+              },
+              "updated_by": {
+                "type": "string"
+              }
+            }
           }
         }
       },
@@ -1345,6 +1437,12 @@
           "supper": {
             "type": "integer",
             "default": 0
+          },
+          "customer": {
+            "type": "string"
+          },
+          "professor": {
+            "type": "string"
           },
           "created_by": {
             "type": "string"

@@ -572,6 +572,12 @@
                 "supper": {
                   "type": "integer"
                 },
+                "customer": {
+                  "type": "string"
+                },
+                "professor": {
+                  "type": "string"
+                },
                 "created_by": {
                   "type": "string"
                 },

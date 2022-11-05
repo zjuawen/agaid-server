@@ -621,7 +621,6 @@
                     "article": {
                       "required": [
                         "id",
-                        "title",
                         "description",
                         "type",
                         "view_count",
@@ -675,6 +674,12 @@
                         },
                         "collect_count": {
                           "type": "integer"
+                        },
+                        "customer": {
+                          "type": "string"
+                        },
+                        "reply_content": {
+                          "type": "string"
                         },
                         "created_by": {
                           "type": "string"
@@ -801,7 +806,6 @@
                     "article": {
                       "required": [
                         "id",
-                        "title",
                         "description",
                         "type",
                         "view_count",
@@ -855,6 +859,12 @@
                         },
                         "collect_count": {
                           "type": "integer"
+                        },
+                        "customer": {
+                          "type": "string"
+                        },
+                        "reply_content": {
+                          "type": "string"
                         },
                         "created_by": {
                           "type": "string"

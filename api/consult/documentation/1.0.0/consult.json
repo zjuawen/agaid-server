@@ -536,7 +536,6 @@
           "article": {
             "required": [
               "id",
-              "title",
               "description",
               "type",
               "view_count",
@@ -591,6 +590,12 @@
               "collect_count": {
                 "type": "integer"
               },
+              "customer": {
+                "type": "string"
+              },
+              "reply_content": {
+                "type": "string"
+              },
               "created_by": {
                 "type": "string"
               },
@@ -613,7 +618,7 @@
               "nickname": {
                 "type": "string"
               },
-              "profile_photo_url": {
+              "avatar": {
                 "type": "string"
               },
               "name": {
@@ -622,7 +627,19 @@
               "phone_number": {
                 "type": "string"
               },
-              "user": {
+              "gender": {
+                "type": "integer"
+              },
+              "province": {
+                "type": "string"
+              },
+              "city": {
+                "type": "string"
+              },
+              "country": {
+                "type": "string"
+              },
+              "language": {
                 "type": "string"
               },
               "created_by": {
@@ -680,6 +697,12 @@
               },
               "supper": {
                 "type": "integer"
+              },
+              "customer": {
+                "type": "string"
+              },
+              "professor": {
+                "type": "string"
               },
               "created_by": {
                 "type": "string"

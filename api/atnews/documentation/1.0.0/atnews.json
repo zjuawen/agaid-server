@@ -1013,6 +1013,12 @@
               "supper": {
                 "type": "integer"
               },
+              "customer": {
+                "type": "string"
+              },
+              "professor": {
+                "type": "string"
+              },
               "created_by": {
                 "type": "string"
               },
@@ -1020,6 +1026,10 @@
                 "type": "string"
               }
             }
+          },
+          "collect_count": {
+            "type": "integer",
+            "default": 0
           },
           "published_at": {
             "type": "string",
@@ -1056,6 +1066,10 @@
           },
           "author": {
             "type": "string"
+          },
+          "collect_count": {
+            "type": "integer",
+            "default": 0
           },
           "published_at": {
             "type": "string",

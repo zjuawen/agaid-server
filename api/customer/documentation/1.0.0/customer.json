@@ -510,6 +510,77 @@
           }
         ]
       }
+    },
+    "/customers/login": {
+      "post": {
+        "deprecated": false,
+        "description": "Create a new record",
+        "responses": {
+          "200": {
+            "description": "response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "properties": {
+                    "foo": {
+                      "type": "string"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Forbidden",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Not found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "unexpected error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        },
+        "summary": "",
+        "tags": [
+          "Customer"
+        ],
+        "requestBody": {
+          "description": "",
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "properties": {
+                  "foo": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
     }
   },
   "components": {
@@ -528,7 +599,7 @@
           "nickname": {
             "type": "string"
           },
-          "profile_photo_url": {
+          "avatar": {
             "type": "string"
           },
           "name": {
@@ -537,61 +608,21 @@
           "phone_number": {
             "type": "string"
           },
-          "user": {
-            "required": [
-              "id",
-              "username",
-              "email",
-              "editable",
-              "supper"
-            ],
-            "properties": {
-              "id": {
-                "type": "string"
-              },
-              "username": {
-                "type": "string"
-              },
-              "email": {
-                "type": "string"
-              },
-              "provider": {
-                "type": "string"
-              },
-              "password": {
-                "type": "string"
-              },
-              "resetPasswordToken": {
-                "type": "string"
-              },
-              "confirmationToken": {
-                "type": "string"
-              },
-              "confirmed": {
-                "type": "boolean"
-              },
-              "blocked": {
-                "type": "boolean"
-              },
-              "role": {
-                "type": "string"
-              },
-              "editable": {
-                "type": "integer"
-              },
-              "menuRole": {
-                "type": "string"
-              },
-              "supper": {
-                "type": "integer"
-              },
-              "created_by": {
-                "type": "string"
-              },
-              "updated_by": {
-                "type": "string"
-              }
-            }
+          "gender": {
+            "type": "integer",
+            "default": 0
+          },
+          "province": {
+            "type": "string"
+          },
+          "city": {
+            "type": "string"
+          },
+          "country": {
+            "type": "string"
+          },
+          "language": {
+            "type": "string"
           }
         }
       },
@@ -603,7 +634,7 @@
           "nickname": {
             "type": "string"
           },
-          "profile_photo_url": {
+          "avatar": {
             "type": "string"
           },
           "name": {
@@ -612,7 +643,20 @@
           "phone_number": {
             "type": "string"
           },
-          "user": {
+          "gender": {
+            "type": "integer",
+            "default": 0
+          },
+          "province": {
+            "type": "string"
+          },
+          "city": {
+            "type": "string"
+          },
+          "country": {
+            "type": "string"
+          },
+          "language": {
             "type": "string"
           },
           "created_by": {

@@ -60,6 +60,10 @@
     "author": {
       "plugin": "users-permissions",
       "model": "user"
+    },
+    "collect_count": {
+      "type": "integer",
+      "default": 0
     }
   }
 }

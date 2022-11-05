@@ -50,6 +50,10 @@
     },
     "phone": {
       "type": "string"
+    },
+    "collect_count": {
+      "type": "integer",
+      "default": 0
     }
   }
 }

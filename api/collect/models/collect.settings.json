@@ -1,0 +1,28 @@
+{
+  "kind": "collectionType",
+  "collectionName": "collects",
+  "info": {
+    "name": "collect"
+  },
+  "options": {
+    "increments": true,
+    "timestamps": true,
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "type": {
+      "type": "integer"
+    },
+    "target": {
+      "type": "integer"
+    },
+    "remark": {
+      "type": "string"
+    },
+    "user": {
+      "plugin": "users-permissions",
+      "model": "user"
+    }
+  }
+}

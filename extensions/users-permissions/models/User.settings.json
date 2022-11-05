@@ -72,6 +72,12 @@
       "default": 0,
       "required": true,
       "private": true
+    },
+    "customer": {
+      "model": "customer"
+    },
+    "professor": {
+      "model": "professor"
     }
   }
 }

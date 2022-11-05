@@ -12,15 +12,6 @@
   },
   "pluginOptions": {},
   "attributes": {
-    "site_name": {
-      "type": "string"
-    },
-    "site_address": {
-      "type": "string"
-    },
-    "site_phone": {
-      "type": "string"
-    },
     "site_logo": {
       "model": "file",
       "via": "related",
@@ -33,7 +24,7 @@
       "required": false,
       "pluginOptions": {}
     },
-    "site_copyright": {
+    "search_keywords": {
       "type": "string"
     }
   }

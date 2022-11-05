@@ -18,7 +18,7 @@
     "nickname": {
       "type": "string"
     },
-    "profile_photo_url": {
+    "avatar": {
       "type": "string"
     },
     "name": {
@@ -27,9 +27,21 @@
     "phone_number": {
       "type": "string"
     },
-    "user": {
-      "plugin": "users-permissions",
-      "model": "user"
+    "gender": {
+      "type": "integer",
+      "default": 0
+    },
+    "province": {
+      "type": "string"
+    },
+    "city": {
+      "type": "string"
+    },
+    "country": {
+      "type": "string"
+    },
+    "language": {
+      "type": "string"
     }
   }
 }

@@ -318,15 +318,6 @@
           "id": {
             "type": "string"
           },
-          "site_name": {
-            "type": "string"
-          },
-          "site_address": {
-            "type": "string"
-          },
-          "site_phone": {
-            "type": "string"
-          },
           "site_logo": {
             "required": [
               "id",
@@ -394,7 +385,7 @@
               }
             }
           },
-          "site_copyright": {
+          "search_keywords": {
             "type": "string"
           },
           "published_at": {
@@ -405,16 +396,7 @@
       },
       "NewConfig": {
         "properties": {
-          "site_name": {
-            "type": "string"
-          },
-          "site_address": {
-            "type": "string"
-          },
-          "site_phone": {
-            "type": "string"
-          },
-          "site_copyright": {
+          "search_keywords": {
             "type": "string"
           },
           "published_at": {

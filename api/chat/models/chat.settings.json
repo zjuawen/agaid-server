@@ -1,0 +1,33 @@
+{
+  "kind": "collectionType",
+  "collectionName": "chats",
+  "info": {
+    "name": "chat",
+    "description": ""
+  },
+  "options": {
+    "increments": true,
+    "timestamps": true,
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "customer": {
+      "model": "customer"
+    },
+    "professor": {
+      "model": "professor"
+    },
+    "content": {
+      "type": "text"
+    },
+    "type": {
+      "type": "integer",
+      "default": 0
+    },
+    "user": {
+      "plugin": "users-permissions",
+      "model": "user"
+    }
+  }
+}
