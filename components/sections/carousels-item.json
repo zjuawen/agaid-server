@@ -25,13 +25,13 @@
     "url": {
       "type": "string"
     },
-    "article": {
-      "model": "article"
-    },
     "sort": {
       "type": "integer",
       "default": 0,
       "required": false
+    },
+    "target": {
+      "type": "integer"
     }
   }
 }

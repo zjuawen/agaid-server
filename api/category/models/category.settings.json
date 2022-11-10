@@ -42,6 +42,10 @@
       "plugin": "upload",
       "required": false,
       "pluginOptions": {}
+    },
+    "level": {
+      "type": "integer",
+      "default": 0
     }
   }
 }

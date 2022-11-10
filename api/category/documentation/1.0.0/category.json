@@ -555,6 +555,9 @@
               "thumb": {
                 "type": "string"
               },
+              "level": {
+                "type": "integer"
+              },
               "created_by": {
                 "type": "string"
               },
@@ -636,6 +639,10 @@
                 "type": "string"
               }
             }
+          },
+          "level": {
+            "type": "integer",
+            "default": 0
           }
         }
       },
@@ -661,6 +668,10 @@
           "sort": {
             "type": "integer",
             "default": 1
+          },
+          "level": {
+            "type": "integer",
+            "default": 0
           },
           "created_by": {
             "type": "string"
