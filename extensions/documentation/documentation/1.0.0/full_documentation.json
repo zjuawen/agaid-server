@@ -14,7 +14,7 @@
       "name": "Apache 2.0",
       "url": "https://www.apache.org/licenses/LICENSE-2.0.html"
     },
-    "x-generation-date": "11/05/2022 5:31:47 PM"
+    "x-generation-date": "11/14/2022 11:40:03 AM"
   },
   "x-strapi-config": {
     "path": "/documentation",
@@ -5699,7 +5699,7 @@
         },
         "summary": "",
         "tags": [
-          "UsersPermissions - User"
+          "UsersPermissions - Customer"
         ],
         "requestBody": {
           "description": "",

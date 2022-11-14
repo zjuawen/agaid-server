@@ -1,6 +1,6 @@
 'use strict';
 const WechatAPI = require('co-wechat-api');
-let wxappApi = new WechatAPI('wxe89bc122e9ccd65b', '94d2629c62b4a2f45cc864d574bc15f9');
+let wxappApi = new WechatAPI('wx431d27fb79c87c91', '8593962aedd91860537990269cc111e1');
 
 /**
  * Read the documentation (https://strapi.io/documentation/developer-docs/latest/development/backend-customization.html#core-services)
