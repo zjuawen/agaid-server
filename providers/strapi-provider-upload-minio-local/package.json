@@ -1,0 +1,13 @@
+{
+  "name": "strapi-provider-upload-minio-local",
+  "private": true,
+  "version": "1.0.0",
+  "description": "strapi-provider-upload-minio-local",
+  "dependencies": {
+    "mime-types": "2.1.35",
+    "minio": "7.0.19"
+  },
+  "author": {
+    "name": "jhx@163.com"
+  }
+}

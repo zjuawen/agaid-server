@@ -1,15 +1,15 @@
 module.exports = ({ env }) => ({
   upload: {
-    provider: 'minio-ce',
+    provider: 'minio-local',
     providerOptions: {
         accessKey: env('MINIO_ACCESS_KEY', 'minioadmin'),
         secretKey: env('MINIO_SECRET_KEY', 'minioadmin'),
         bucket: env('MINIO_BUCKET', 'public'),
-        endpointSSL: env('MINIO_USE_SSL', 'true'),
+        endpointSSL: env('MINIO_USE_SSL', 'false'),
         endPoint: env('MINIO_ENDPOINT', 'oss.microripples.cn'),
         port: env('MINIO_PORT', '19999'),
         host: env('MINIO_HOST', 'oss.microripples.cn'),
-        hostSSL: env('MINIO_USE_SSL', 'true'),
+        hostSSL: env('MINIO_USE_SSL', 'false'),
         folder: env('MINIO_FOLDER', 'agaid'),
     },
   },

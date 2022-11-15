@@ -29,7 +29,7 @@
     "strapi-plugin-i18n": "3.6.8",
     "strapi-plugin-upload": "3.6.8",
     "strapi-plugin-users-permissions": "3.6.8",
-    "strapi-provider-upload-minio-ce": "^1.1.0",
+    "strapi-provider-upload-minio-local": "file:providers/strapi-provider-upload-minio-local",
     "strapi-utils": "3.6.8"
   },
   "author": {
