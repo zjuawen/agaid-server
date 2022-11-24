@@ -1,5 +1,6 @@
 const Minio = require('minio');
 const mime = require("mime-types");
+const http = require('http')
 const { sanitizeEntity } = require('strapi-utils');
 
 module.exports = {
@@ -34,6 +35,10 @@ module.exports = {
 
     const bucket = uploadConfig.bucket;
     const fileName = file.url;
-    return MINIO.getObject(bucket, fileName);
+    const ret = await MINIO.presignedGetObject(bucket, fileName);
+    // console.log(ret);
+
+    ctx.response.redirect(ret);
+    // return ret;
   }
 };
