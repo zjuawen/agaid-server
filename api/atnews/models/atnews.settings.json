@@ -64,6 +64,9 @@
     "collect_count": {
       "type": "integer",
       "default": 0
+    },
+    "categories": {
+      "collection": "category"
     }
   }
 }

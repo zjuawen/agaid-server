@@ -1031,6 +1031,48 @@
             "type": "integer",
             "default": 0
           },
+          "categories": {
+            "type": "array",
+            "items": {
+              "required": [
+                "id",
+                "name",
+                "type"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "name": {
+                  "type": "string"
+                },
+                "parent": {
+                  "type": "string"
+                },
+                "type": {
+                  "type": "integer"
+                },
+                "slug": {
+                  "type": "string"
+                },
+                "sort": {
+                  "type": "integer"
+                },
+                "thumb": {
+                  "type": "string"
+                },
+                "level": {
+                  "type": "integer"
+                },
+                "created_by": {
+                  "type": "string"
+                },
+                "updated_by": {
+                  "type": "string"
+                }
+              }
+            }
+          },
           "published_at": {
             "type": "string",
             "format": "date-time"
@@ -1070,6 +1112,12 @@
           "collect_count": {
             "type": "integer",
             "default": 0
+          },
+          "categories": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
           },
           "published_at": {
             "type": "string",
