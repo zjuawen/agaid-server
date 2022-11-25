@@ -71,7 +71,7 @@
       "type": "integer",
       "default": 0,
       "required": true,
-      "private": true
+      "private": false
     },
     "customer": {
       "model": "customer"

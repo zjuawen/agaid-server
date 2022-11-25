@@ -734,6 +734,9 @@
           "collect_count": {
             "type": "integer",
             "default": 0
+          },
+          "auth_content": {
+            "type": "string"
           }
         }
       },
@@ -768,6 +771,9 @@
           "collect_count": {
             "type": "integer",
             "default": 0
+          },
+          "auth_content": {
+            "type": "string"
           },
           "created_by": {
             "type": "string"

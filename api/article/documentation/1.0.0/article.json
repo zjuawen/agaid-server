@@ -926,6 +926,9 @@
               "collect_count": {
                 "type": "integer"
               },
+              "auth_content": {
+                "type": "string"
+              },
               "created_by": {
                 "type": "string"
               },

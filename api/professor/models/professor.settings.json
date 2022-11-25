@@ -54,6 +54,9 @@
     "collect_count": {
       "type": "integer",
       "default": 0
+    },
+    "auth_content": {
+      "type": "text"
     }
   }
 }
