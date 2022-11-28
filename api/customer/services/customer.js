@@ -46,6 +46,7 @@ module.exports = {
 		userForm.password = customer.openid;
 		userForm.confirmed = true;
 		userForm.customer = customer.id;
+		userForm.supper = 0;
 
 		try {
 		  	const user = await strapi.query('user', 'users-permissions').create(userForm);
