@@ -1,0 +1,33 @@
+{
+  "kind": "collectionType",
+  "collectionName": "signs",
+  "info": {
+    "name": "sign",
+    "description": ""
+  },
+  "options": {
+    "increments": true,
+    "timestamps": true,
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "customer": {
+      "model": "customer"
+    },
+    "user": {
+      "plugin": "users-permissions",
+      "model": "user"
+    },
+    "news": {
+      "model": "atnews"
+    },
+    "infos": {
+      "type": "json"
+    },
+    "status": {
+      "type": "integer",
+      "default": 0
+    }
+  }
+}

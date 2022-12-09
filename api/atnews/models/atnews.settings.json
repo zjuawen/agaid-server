@@ -67,6 +67,10 @@
     },
     "categories": {
       "collection": "category"
+    },
+    "is_sign": {
+      "type": "boolean",
+      "default": false
     }
   }
 }

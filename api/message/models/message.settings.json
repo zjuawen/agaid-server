@@ -1,0 +1,31 @@
+{
+  "kind": "collectionType",
+  "collectionName": "messages",
+  "info": {
+    "name": "message"
+  },
+  "options": {
+    "increments": true,
+    "timestamps": true,
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "content": {
+      "type": "richtext"
+    },
+    "customer": {
+      "model": "customer"
+    },
+    "reply_content": {
+      "type": "richtext"
+    },
+    "reply_user": {
+      "plugin": "users-permissions",
+      "model": "user"
+    },
+    "reply_time": {
+      "type": "datetime"
+    }
+  }
+}

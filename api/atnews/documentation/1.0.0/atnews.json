@@ -1073,6 +1073,10 @@
               }
             }
           },
+          "is_sign": {
+            "type": "boolean",
+            "default": false
+          },
           "published_at": {
             "type": "string",
             "format": "date-time"
@@ -1118,6 +1122,10 @@
             "items": {
               "type": "string"
             }
+          },
+          "is_sign": {
+            "type": "boolean",
+            "default": false
           },
           "published_at": {
             "type": "string",
