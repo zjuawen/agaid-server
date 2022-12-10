@@ -12,6 +12,7 @@
   "devDependencies": {},
   "dependencies": {
     "co-wechat-api": "^3.11.0",
+    "fluent-ffmpeg": "^2.1.2",
     "knex": "0.21.18",
     "koa2-ratelimit": "^1.1.2",
     "mime-types": "2.1.27",

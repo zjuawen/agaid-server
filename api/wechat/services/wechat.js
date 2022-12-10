@@ -15,5 +15,9 @@ module.exports = {
 	async getUserInfo (openid) {
 		let userInfo = await wxappApi.getUser(openid);
 	    return userInfo;
+	},
+	async getAccessToken () {
+		let token = await wxappApi.getAccessToken();
+		return token.accessToken;
 	}
 };

@@ -1,3 +1,20 @@
 {
-  "routes": []
+  "routes": [
+    {
+      "method": "POST",
+      "path": "/wechat/check",
+      "handler": "wechat.checkWords",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/wechat/checkFile",
+      "handler": "wechat.checkMedias",
+      "config": {
+        "policies": []
+      }
+    }
+  ]
 }
