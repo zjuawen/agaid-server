@@ -78,6 +78,10 @@
     },
     "professor": {
       "model": "professor"
+    },
+    "points": {
+      "type": "integer",
+      "default": 0
     }
   }
 }

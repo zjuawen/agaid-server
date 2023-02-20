@@ -560,6 +560,12 @@
               "language": {
                 "type": "string"
               },
+              "point_code": {
+                "type": "string"
+              },
+              "is_edit": {
+                "type": "boolean"
+              },
               "created_by": {
                 "type": "string"
               },
@@ -677,6 +683,9 @@
               },
               "professor": {
                 "type": "string"
+              },
+              "points": {
+                "type": "integer"
               },
               "created_by": {
                 "type": "string"

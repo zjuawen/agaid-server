@@ -53,6 +53,11 @@ module.exports = {
 		  	const sanitizedUser = sanitizeEntity(user, {
 		    	model: strapi.query('user', 'users-permissions').model,
 		  	});
+
+		  	// 注册获得积分
+		  	const integralServices = strapi.services.integral;
+			await integralServices.setIntergalChange(user.id, 1, 1, '');
+
 		  	return sanitizedUser;
 		} 
 		catch (err) {

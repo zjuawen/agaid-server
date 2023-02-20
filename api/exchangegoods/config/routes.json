@@ -1,0 +1,84 @@
+{
+  "routes": [
+    {
+      "method": "GET",
+      "path": "/exchangegoods",
+      "handler": "exchangegoods.find",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/exchangegoods/count",
+      "handler": "exchangegoods.count",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/exchangegoods/:id",
+      "handler": "exchangegoods.findOne",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/exchangegoods/exchange",
+      "handler": "exchangegoods.exchange",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/exchangegoods/done",
+      "handler": "exchangegoods.done",
+      "config": {
+        "policies": ["plugins::users-permissions.isAuthenticated"]
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/exchangegoods",
+      "handler": "exchangegoods.create",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "PUT",
+      "path": "/exchangegoods/:id",
+      "handler": "exchangegoods.update",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "DELETE",
+      "path": "/exchangegoods/:id",
+      "handler": "exchangegoods.delete",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/exchangegoods/publish/:id",
+      "handler": "exchangegoods.publish",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/exchangegoods/unpublish/:id",
+      "handler": "exchangegoods.unpublish",
+      "config": {
+        "policies": []
+      }
+    }
+  ]
+}

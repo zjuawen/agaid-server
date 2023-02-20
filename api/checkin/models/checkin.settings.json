@@ -1,0 +1,40 @@
+{
+  "kind": "collectionType",
+  "collectionName": "checkins",
+  "info": {
+    "name": "checkin",
+    "description": ""
+  },
+  "options": {
+    "increments": true,
+    "timestamps": true,
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "user": {
+      "plugin": "users-permissions",
+      "model": "user"
+    },
+    "customer": {
+      "model": "customer"
+    },
+    "professor": {
+      "model": "professor"
+    },
+    "check_date": {
+      "type": "date"
+    },
+    "is_end": {
+      "type": "boolean",
+      "default": false
+    },
+    "target": {
+      "type": "string"
+    },
+    "type": {
+      "type": "integer",
+      "default": 1
+    }
+  }
+}

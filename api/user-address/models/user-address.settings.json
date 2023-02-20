@@ -1,0 +1,31 @@
+{
+  "kind": "collectionType",
+  "collectionName": "user_addresses",
+  "info": {
+    "name": "user_address",
+    "description": ""
+  },
+  "options": {
+    "increments": true,
+    "timestamps": true,
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "name": {
+      "type": "string"
+    },
+    "phone": {
+      "type": "string"
+    },
+    "customer": {
+      "model": "customer"
+    },
+    "address": {
+      "type": "string"
+    },
+    "region": {
+      "type": "string"
+    }
+  }
+}

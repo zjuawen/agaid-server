@@ -1,0 +1,52 @@
+{
+  "routes": [
+    {
+      "method": "GET",
+      "path": "/exchangeorders",
+      "handler": "exchangeorder.find",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/exchangeorders/count",
+      "handler": "exchangeorder.count",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/exchangeorders/:id",
+      "handler": "exchangeorder.findOne",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/exchangeorders",
+      "handler": "exchangeorder.create",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "PUT",
+      "path": "/exchangeorders/:id",
+      "handler": "exchangeorder.update",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "DELETE",
+      "path": "/exchangeorders/:id",
+      "handler": "exchangeorder.delete",
+      "config": {
+        "policies": []
+      }
+    }
+  ]
+}

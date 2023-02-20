@@ -623,6 +623,13 @@
           },
           "language": {
             "type": "string"
+          },
+          "point_code": {
+            "type": "string"
+          },
+          "is_edit": {
+            "type": "boolean",
+            "default": false
           }
         }
       },
@@ -658,6 +665,13 @@
           },
           "language": {
             "type": "string"
+          },
+          "point_code": {
+            "type": "string"
+          },
+          "is_edit": {
+            "type": "boolean",
+            "default": false
           },
           "created_by": {
             "type": "string"

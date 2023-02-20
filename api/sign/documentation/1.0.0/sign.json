@@ -560,6 +560,12 @@
               "language": {
                 "type": "string"
               },
+              "point_code": {
+                "type": "string"
+              },
+              "is_edit": {
+                "type": "boolean"
+              },
               "created_by": {
                 "type": "string"
               },
@@ -621,6 +627,9 @@
               },
               "professor": {
                 "type": "string"
+              },
+              "points": {
+                "type": "integer"
               },
               "created_by": {
                 "type": "string"
@@ -697,6 +706,53 @@
           "status": {
             "type": "integer",
             "default": 0
+          },
+          "type": {
+            "type": "integer",
+            "default": 1
+          },
+          "goods": {
+            "required": [
+              "id"
+            ],
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "name": {
+                "type": "string"
+              },
+              "number": {
+                "type": "integer"
+              },
+              "content": {
+                "type": "string"
+              },
+              "start_time": {
+                "type": "string"
+              },
+              "end_time": {
+                "type": "string"
+              },
+              "integral": {
+                "type": "integer"
+              },
+              "type": {
+                "type": "integer"
+              },
+              "image": {
+                "type": "string"
+              },
+              "published_at": {
+                "type": "string"
+              },
+              "created_by": {
+                "type": "string"
+              },
+              "updated_by": {
+                "type": "string"
+              }
+            }
           }
         }
       },
@@ -717,6 +773,13 @@
           "status": {
             "type": "integer",
             "default": 0
+          },
+          "type": {
+            "type": "integer",
+            "default": 1
+          },
+          "goods": {
+            "type": "string"
           },
           "created_by": {
             "type": "string"

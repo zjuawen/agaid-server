@@ -87,7 +87,7 @@ module.exports = {
     const { id } = ctx.params;
     const model = 'application::atnews.atnews'
 
-    const entity = await strapi.services.article.findOne({ id, _publicationState: 'preview' });
+    const entity = await strapi.services.atnews.findOne({ id, _publicationState: 'preview' });
 
     if (!entity[PUBLISHED_AT_ATTRIBUTE]) {
       throw strapi.errors.badRequest('already.draft');

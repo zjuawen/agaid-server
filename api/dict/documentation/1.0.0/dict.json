@@ -544,6 +544,9 @@
           "del_flag": {
             "type": "boolean",
             "default": false
+          },
+          "target": {
+            "type": "string"
           }
         }
       },
@@ -573,6 +576,9 @@
           "del_flag": {
             "type": "boolean",
             "default": false
+          },
+          "target": {
+            "type": "string"
           },
           "created_by": {
             "type": "string"

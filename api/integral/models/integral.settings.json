@@ -1,0 +1,51 @@
+{
+  "kind": "collectionType",
+  "collectionName": "integrals",
+  "info": {
+    "name": "Integral",
+    "description": ""
+  },
+  "options": {
+    "increments": true,
+    "timestamps": true,
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "user": {
+      "plugin": "users-permissions",
+      "model": "user"
+    },
+    "points": {
+      "type": "integer"
+    },
+    "type": {
+      "type": "integer"
+    },
+    "desc": {
+      "type": "string"
+    },
+    "customer": {
+      "model": "customer"
+    },
+    "professor": {
+      "model": "professor"
+    },
+    "target": {
+      "type": "string"
+    },
+    "is_return": {
+      "type": "boolean",
+      "default": false,
+      "required": true
+    },
+    "is_delete": {
+      "type": "boolean",
+      "default": false,
+      "required": true
+    },
+    "remark": {
+      "type": "string"
+    }
+  }
+}

@@ -47,14 +47,15 @@ module.exports = {
 		}
 		let config = await strapi.services.config.find();
 		let collects = await strapi.services.collect.find({ user: user.id });
+		let todayCheckin = await strapi.services.checkin.getCheckInfo(user.id);
 		const jwt = strapi.plugins['users-permissions'].services.jwt.issue(_.pick(user, ['id']));
 		return ctx.send({
 			code: 0,
 		    jwt,
 		    config,
 		    user: user,
-		    collects: collects
+		    collects: collects,
+		    checkin: todayCheckin
 		});
-		
 	},
 };

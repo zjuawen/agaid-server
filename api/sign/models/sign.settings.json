@@ -28,6 +28,13 @@
     "status": {
       "type": "integer",
       "default": 0
+    },
+    "type": {
+      "type": "integer",
+      "default": 1
+    },
+    "goods": {
+      "model": "exchangegoods"
     }
   }
 }

@@ -642,6 +642,9 @@
               "professor": {
                 "type": "string"
               },
+              "points": {
+                "type": "integer"
+              },
               "created_by": {
                 "type": "string"
               },

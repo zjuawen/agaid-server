@@ -42,6 +42,13 @@
     },
     "language": {
       "type": "string"
+    },
+    "point_code": {
+      "type": "string"
+    },
+    "is_edit": {
+      "type": "boolean",
+      "default": false
     }
   }
 }
