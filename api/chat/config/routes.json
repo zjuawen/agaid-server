@@ -25,6 +25,30 @@
       }
     },
     {
+      "method": "GET",
+      "path": "/chats/professor/:id",
+      "handler": "chat.professor",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/chats/hasnews/:id",
+      "handler": "chat.hasnews",
+      "config": {
+        "policies": []
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/chats/doread",
+      "handler": "chat.doread",
+      "config": {
+        "policies": []
+      }
+    },
+    {
       "method": "POST",
       "path": "/chats",
       "handler": "chat.create",

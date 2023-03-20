@@ -28,6 +28,10 @@
     "user": {
       "plugin": "users-permissions",
       "model": "user"
+    },
+    "read": {
+      "type": "boolean",
+      "default": false
     }
   }
 }
