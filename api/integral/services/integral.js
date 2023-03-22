@@ -38,7 +38,10 @@ module.exports = {
 				    	desc: (desc || cfg['remark']),
 				    	customer: '',
 				    	professor: '',
-				    	target: (target || '')
+				    	target: (target || ''),
+				    	is_return: 0,
+				    	is_delete: 0
+
 				    };
 				    if (entity['customer'] && entity['customer']['id']) {
 				    	log['customer'] = entity['customer']['id'];
@@ -99,7 +102,9 @@ module.exports = {
 				    	desc: (desc || cfg['remark']),
 				    	customer: '',
 				    	professor: '',
-				    	target: (target || '')
+				    	target: (target || ''),
+				    	is_return: 0,
+				    	is_delete: 0
 				    };
 				    if (entity['customer'] && entity['customer']['id']) {
 				    	log['customer'] = entity['customer']['id'];
