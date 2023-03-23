@@ -36,8 +36,8 @@ module.exports = {
 				    	points: _points,
 				    	type: type,
 				    	desc: (desc || cfg['remark']),
-				    	customer: '',
-				    	professor: '',
+				    	// customer: '',
+				    	// professor: '',
 				    	target: (target || ''),
 				    	is_return: 0,
 				    	is_delete: 0
