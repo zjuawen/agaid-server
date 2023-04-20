@@ -2,7 +2,7 @@
   "name": "thfp",
   "private": true,
   "version": "0.1.0",
-  "description": "助农小程序管理平台",
+  "description": "农一通小程序管理平台",
   "scripts": {
     "develop": "strapi develop",
     "start": "strapi start",
