@@ -14,4 +14,15 @@ module.exports = ({ env }) => ({
         folder: env('MINIO_FOLDER', 'agaid'),
     },
   },
+        graphql: {
+                endpoint: '/DISABLED',
+                shadowCRUD: true,
+                playgroundAlways: false,
+                depthLimit: 7,
+                amountLimit: 100,
+                apolloServer: {
+                        tracing: false,
+                },
+        },
+
 });

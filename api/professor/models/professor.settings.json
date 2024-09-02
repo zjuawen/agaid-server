@@ -57,6 +57,27 @@
     },
     "auth_content": {
       "type": "text"
+    },
+    "unit": {
+      "type": "string"
+    },
+    "jtitle": {
+      "type": "string"
+    },
+    "specialty": {
+      "type": "string"
+    },
+    "files": {
+      "collection": "file",
+      "via": "related",
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos"
+      ],
+      "plugin": "upload",
+      "required": false,
+      "pluginOptions": {}
     }
   }
 }

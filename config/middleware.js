@@ -13,8 +13,10 @@ module.exports = {
                 'http://192.168.88.166:8301',
                 'http://192.168.88.166:8084',
                 'https://agaid.microripples.cn',
-                'https://agaid.microripples.cn:8339'
+                'https://agaid.microripples.cn:8339',
+		'https://fjdxagaid.bbtv.cn:8443',
+		'https://fjdxagaid.bbtv.cn'	
             ]
-        }
+        },
     }
 };
