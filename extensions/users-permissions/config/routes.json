@@ -1,0 +1,19 @@
+{
+  "routes": [
+    {
+      "method": "POST",
+      "path": "/users/:id",
+      "handler": "User.checkandupdate",
+      "config": {
+        "policies": [],
+        "prefix": "",
+        "description": "Check and Update a user",
+        "tag": {
+          "plugin": "users-permissions",
+          "name": "User",
+          "actionType": "update"
+        }
+      }
+    }
+  ]
+}

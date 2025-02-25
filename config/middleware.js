@@ -9,6 +9,7 @@ module.exports = {
                 'http://localhost:5337',
                 'http://127.0.0.1:5337',
                 'http://localhost:8301',
+                'http://localhost:8081',
                 'http://localhost:8388',
                 'http://192.168.88.166:8301',
                 'http://192.168.88.166:8084',

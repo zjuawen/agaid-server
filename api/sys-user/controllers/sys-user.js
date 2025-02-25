@@ -37,13 +37,25 @@ module.exports = {
 		  provider: 'local',
 		};
 
-		// Password is required.
+		// Password is required and must meet strength requirements
 		if (!params.password) {
 		  return ctx.badRequest(
 		    null,
 		    formatError({
 		      id: 'Auth.form.error.password.provide',
 		      message: 'Please provide your password.',
+		    })
+		  );
+		}
+
+		// Check password strength
+		const passwordRegex = /^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[!@#$%^&*(),.?":{}|<>])[A-Za-z\d!@#$%^&*(),.?":{}|<>]{12,}$/;
+		if (!passwordRegex.test(params.password)) {
+		  return ctx.badRequest(
+		    null,
+		    formatError({
+		      id: 'Auth.form.error.password.strength',
+		      message: '新建密码必须至少包含12个字符，包括大小写字母、数字和特殊字符。',
 		    })
 		  );
 		}
