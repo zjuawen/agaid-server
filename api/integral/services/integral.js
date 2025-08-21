@@ -108,9 +108,13 @@ module.exports = {
 				    };
 				    if (entity['customer'] && entity['customer']['id']) {
 				    	log['customer'] = entity['customer']['id'];
+				    } else {
+				    	delete log['customer']
 				    }
 				    if (entity['professor'] && entity['professor']['id']) {
 				    	log['professor'] = entity['professor']['id'];
+				    } else {
+				    	delete log['professor']
 				    }
 				    const logRet = await strapi.query('integral').create(log);
 				    
